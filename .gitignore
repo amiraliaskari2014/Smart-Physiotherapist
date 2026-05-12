@@ -1,0 +1,5 @@
+report_text.txt
+.venv/
+__pycache__/
+*.npy
+*.zip
