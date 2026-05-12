@@ -93,6 +93,8 @@ Labels are algorithmically embedded into the output visual structures. A typical
 
 ---
 
+> **Note:** The raw and preprocessed datasets (`.zip` files) are not included in this repository due to GitHub file size limits. 
+
 <p align="center">
   <i>Developed for the Edge AI coursework – Politecnico di Milano.</i>
 </p>
